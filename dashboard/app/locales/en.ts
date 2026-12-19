@@ -16,8 +16,10 @@ import team from './parts/team.en'
 import workflows from './parts/workflows.en'
 import support from './parts/support.en'
 import themes from './parts/theme.en'
+import office3d from './parts/office3d.en'
 
 const en: Record<MessageKey, string> = {
+  ...office3d,
   ...dataPage,
   ...team,
   ...workflows,

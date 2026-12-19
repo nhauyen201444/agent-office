@@ -15,8 +15,10 @@ import team from './parts/team.vi'
 import workflows from './parts/workflows.vi'
 import support from './parts/support.vi'
 import themes from './parts/theme.vi'
+import office3d from './parts/office3d.vi'
 
 const vi = {
+  ...office3d,
   ...dataPage,
   ...team,
   ...workflows,
