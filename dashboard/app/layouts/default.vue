@@ -196,6 +196,7 @@ const items = computed<NavigationMenuItem[][]>(() => {
       ]
     },
     { value: 'watch', label: t('watch.title'), icon: 'i-lucide-layout-grid', to: '/watch', children: watchBoards.value },
+    { label: t('o3d.title'), icon: 'i-lucide-box', to: '/office3d' },
     // the office's AI connections: an admin's
     ...(isOfficeAdmin.value
       ? [{
