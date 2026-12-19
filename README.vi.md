@@ -62,6 +62,8 @@ Bạn không phải chờ tính năng trên lộ trình của ai cả. Văn phò
 
 ## Bắt đầu nhanh
 
+> **Cài 1 click:** Windows bấm đúp `CaiDat-1Click.bat`, macOS/Linux chạy `./cai-dat.sh`; chọn chạy bằng Docker hoặc không Docker. Hướng dẫn đầy đủ: [docs/vi/CAI-DAT.md](docs/vi/CAI-DAT.md). Sơ đồ vai trò agent: [docs/vi/VAI-TRO-AGENT.md](docs/vi/VAI-TRO-AGENT.md). Xem cả đội làm việc trong **Văn phòng 3D** (menu trái, hoặc http://localhost:2704/office3d).
+
 Cần: **git** và ít nhất một tài khoản AI (Claude Code / Codex CLI đã đăng nhập, hoặc một API key). Go ≥ 1.27, Node 22 và pnpm thì `scripts/install.sh` tự kiểm và cài nếu thiếu (vào `~/.local`, không cần sudo). Chạy trên macOS và Linux; Windows thì chạy `powershell -ExecutionPolicy Bypass -File scripts\install.ps1` (thêm `-Run` để bật luôn): script tự cài WSL2 + Ubuntu nếu thiếu (lần đầu cần PowerShell quyền admin, có thể phải khởi động lại rồi chạy lại), chép repo vào Ubuntu và chạy `install.sh` trong đó.
 
 ### Kiểu AI 🤖
@@ -179,7 +181,7 @@ flowchart LR
 | `office project add/list/rm` | Quản lý project (không có path = trợ lý toàn máy) |
 | `office provider add/list/test` | Kết nối AI |
 | `office user create/list/passwd` | Admin đầu tiên (thay `admin` / `admin`), liệt kê tài khoản, đặt lại mật khẩu |
-| `office pack list` | Gói khởi tạo (agent + quy trình cho project mới) |
+| `office packs` | Gói khởi tạo (agent + quy trình cho project mới) |
 | `office export / import / backup` | Chuyển cấu hình giữa các máy, sao lưu database |
 | `office service install/status/uninstall` | Tự bật cùng phiên đăng nhập máy |
 

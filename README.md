@@ -62,6 +62,8 @@ So you don't have to wait for a feature on a roadmap. The office bends to how *y
 
 ## Quick start
 
+> **One-click install:** on Windows double-click `CaiDat-1Click.bat`, on macOS/Linux run `./cai-dat.sh`; pick Docker or no Docker. Vietnamese guide: [docs/vi/CAI-DAT.md](docs/vi/CAI-DAT.md). Watch the whole team at work in the **3D office** (left menu, or http://localhost:2704/office3d).
+
 Requirements: **git** and at least one AI account (Claude Code / Codex CLI logged in, or an API key). `scripts/install.sh` checks for Go ≥ 1.27, Node 22 and pnpm and installs whatever is missing (into `~/.local`, no sudo). Runs on macOS and Linux; on Windows run `powershell -ExecutionPolicy Bypass -File scripts\install.ps1` (add `-Run` to start it): it installs WSL2 + Ubuntu when missing (the first run needs an administrator PowerShell and maybe a restart, then run it again), clones the repo into Ubuntu and runs `install.sh` there.
 
 ### The AI way 🤖
